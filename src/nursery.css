@@ -1,0 +1,277 @@
+:host{all:initial;color-scheme:light}
+.app{font:14px/1.5 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:0}
+*,*::after,*::before{box-sizing:border-box}
+[hidden]{display:none!important}
+button,input{font:inherit;color:inherit}
+button{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;white-space:nowrap;font-weight:650;background:none;border-radius:10px;padding:0;transition:filter .15s,background .15s}
+button:hover{filter:brightness(1.05)}
+button:focus-visible{outline:2px solid #689fff;outline-offset:1px}
+h2,h3,p{margin:0}small{font-weight:700}
+#kidLink{position:fixed;right:18px;top:115px;z-index:2147482980;max-width:min(166px,48vw);gap:5px;height:39px;border-radius:25px;background:linear-gradient(120deg,#fff,#e9f1ff);border:1px solid #bacfff;padding:0 13px 0 3px;color:#214072;font-weight:700;font-size:13px;box-shadow:0 4px 16px #25376722}
+#kidLink:hover{transform:translateY(-1px);box-shadow:0 6px 16px #25376735}
+#kidLink #reserve,#kidLink em#peek{display:none}
+#kidLink>span:last-child{color:#587fee}
+#kidLink img{width:33px;height:36px;object-fit:cover;object-position:50% 28%;border-radius:12px}
+#kidLink em{font-size:.84em;color:#bdd6ff;font-style:normal;margin-left:3px}
+#kidLink strong{font-size:.86em;color:#ffdb9c;margin-left:auto}
+#kidPop{position:fixed;right:19px;top:min(315px,40vh);z-index:2147483010;display:flex;flex-direction:row-reverse;width:max-content;max-width:min(330px,95vw);gap:0;align-items:center;pointer-events:auto;white-space:normal;text-align:left;cursor:pointer;filter:drop-shadow(0 6px 13px #142c5d2e)}
+#kidPop img{height:89px;width:78px;object-fit:cover;object-position:50% 24%;z-index:2}
+.bubbleCard{color:#183a7a;font-weight:700;background:white;border:2px solid #87aaff;border-radius:22px 22px 4px 22px;padding:11px 24px 11px 15px;margin-right:-16px}
+#crib{--ink:#172e58;--sky:#345fee;--cool:#5a7097;position:fixed;inset:0;z-index:2147483150;display:grid;place-items:center;background:radial-gradient(circle at 34% 42%,#21418cd4,#061937ee 75%);backdrop-filter:blur(12px);color:var(--ink);font-size:15px;color-scheme:light}
+#room{position:relative;width:min(954px,97vw);max-height:96dvh;overflow:auto;scrollbar-width:thin;scrollbar-color:#a0b6ef transparent;background:#f1f6ff;border:1px solid #fff;border-radius:29px;padding:20px 24px 0;box-shadow:0 18px 120px #00042370;letter-spacing:0;font-variant-numeric:tabular-nums}
+#crib .row,#crib .babyTop,.babyTop>div,.milkFoot,.fridge,.nodes,.voice,.sceneTitle,#kidBottom{display:flex;align-items:center;justify-content:space-between;gap:9px}
+#crib button{font-size:.92em;line-height:1.3;min-height:34px;padding:7px 12px;background:#e5edff;color:#2a54c9;border-radius:12px;font-weight:650}
+#crib button:hover{background:#d5e3ff;filter:none}
+#crib button:disabled{opacity:.55;cursor:default}
+#crib button:focus-visible{outline:3px solid #4074fb;outline-offset:2px}
+#crib .babyTop{margin:0 2px 17px;justify-content:flex-start}
+.babyTop>div{gap:14px}
+.babyTop strong{font-size:1.54em;letter-spacing:.015em}
+.babyTop small{font-weight:600;color:#345dbe;background:#e4edff;padding:3px 10px;border-radius:7px}
+#practice{margin-left:auto}
+#crib #kidClose{font-size:1.58em;line-height:1;width:37px;height:37px;padding:0;color:#5d76a1;background:#fff;border-radius:50%}
+.babyBody{display:grid;grid-template-columns:40fr 53fr;gap:18px}
+.portrait,.milkBar,.brain{border-radius:22px;background:white;border:1px solid #d7e3f9;box-shadow:0 4px 9px #527bce09}
+.portrait{overflow:hidden;display:flex;flex-direction:column}
+.kidSky{position:relative;isolation:isolate;overflow:hidden;flex:1;min-height:352px;background:radial-gradient(circle at 50% 46%,#ecf9ff 5%,#a7ceff65 60%),linear-gradient(150deg,#aec8ff,#badbff 58%,#dcf3ff)}
+.kidSky:before,.kidSky:after{content:"";position:absolute;inset:0;pointer-events:none}
+.kidSky:before{background-image:radial-gradient(#fff 1.6px,transparent 1.9px),radial-gradient(#ffffffab 1px,transparent 1.4px);background-size:42px 46px,25px 27px;opacity:.72;mask-image:linear-gradient(20deg,#000,transparent 60%,#000)}
+.kidSky:after{top:auto;height:114px;z-index:-1;background:radial-gradient(ellipse 100px 63px at 13% 60%,#f7faff 98%,transparent),radial-gradient(ellipse 120px 80px at 95% 72%,#f7faff 98%,transparent),linear-gradient(transparent 50%,#f7faff 50%)}
+.moon{position:absolute;top:24%;left:5%;font:900 47px Georgia,serif;color:#ffefac;transform:rotate(-24deg);text-shadow:0 2px 6px #5282cd50}
+.skyStars{position:absolute;top:39%;right:7%;color:#fff;font-size:37px}
+#shuguang{position:absolute;inset:auto 0 30px;margin:auto;display:block;height:calc(100% - 104px);width:97%;max-height:390px;object-fit:contain;filter:drop-shadow(0 8px 10px #2d5a9920);transform-origin:50% 100%}
+#stageBadge{position:absolute;bottom:13px;left:50%;transform:translateX(-50%);white-space:pre;border-radius:34px;background:#17396d;color:white;padding:6px 18px;font-size:.92em;font-weight:700;box-shadow:0 4px 11px #18396126}
+#babyWord{position:absolute;top:16px;left:6%;right:6%;background:white;border-radius:19px;box-shadow:0 6px 18px #2955a620;padding:11px 15px;z-index:4;display:flex;align-items:center;justify-content:center;min-height:50px;text-align:center;font-size:1.06em;line-height:1.47;font-weight:700}
+#babyWord:after{content:"";position:absolute;bottom:-8px;left:44%;width:18px;height:18px;background:white;transform:rotate(43deg);border-radius:0 0 5px}
+.voice{padding:10px 17px 5px;font-size:.92em;font-weight:600}
+#crib #speech{border-radius:22px;padding:5px 12px;min-height:28px}
+#crib #speech[aria-pressed=true]{color:#087861;background:#d9f8ee}
+#scenes{padding:7px 17px 17px}
+.sceneTitle{color:var(--cool);font-size:.92em}
+.sceneTitle small{font-weight:450}
+.sceneBtns{margin-top:7px;display:flex;gap:5px}
+#crib .sceneBtns button{font-size:.84em;padding:6px 7px;flex:auto;border-radius:9px}
+#realTip{padding:8px 17px 15px;color:#61779e;font-size:.92em}
+.desk{display:flex;flex-direction:column;gap:14px;min-width:0}
+.milkBar,.brain{padding:17px 22px}
+#crib .row b{font-size:1.1em}
+#crib .lite{background:none;color:#335ddd;padding:0 2px;min-height:24px;font-size:.9em}
+.amt strong{font:750 2.12em/1.29 "Segoe UI",system-ui,sans-serif;letter-spacing:-.04em}
+.amt span{color:#6e80a2;font-size:.94em;font-weight:550}
+.tank{height:9px;border-radius:7px;background:#e5eeff;overflow:hidden;margin:10px 0 6px}
+#liquid{border-radius:8px;height:100%;background:linear-gradient(90deg,#5e7eff,#43ccda);transition:width .32s}
+.milkFoot{font-size:.83em;color:var(--cool)}
+.fridge{padding:9px 11px;background:#f1f6ff;border-radius:17px}
+.fridge>div{margin-right:auto}
+.fridge small,#growth,#record{font-weight:500;color:var(--cool)}
+.fridge small{display:block}
+.milkIcon{width:36px;flex:none}
+#crib #feedOne,#crib #feedAll{color:#fff;background:#345eec;min-height:40px}
+#crib #feedAll{color:#2b56d1;background:#dce7ff}
+#crib #feedOne:hover,#crib #feedAll:hover{filter:brightness(1.08)}
+.brain{flex:1}
+#topology{color:#5370bc;font:600 .94em Consolas,monospace;white-space:pre}
+.nodes{margin:2px 0 9px;padding-bottom:10px;border-bottom:1px solid #e2eafb}
+#wiring{width:40%;height:81px}
+#forecast{font-size:.99em}
+#odds{margin:10px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.85em;color:#465d87}
+#odds>div{display:flex;align-items:center;gap:6px}
+#odds>div>div{flex:1;min-width:12px;background:#e8eff9;border-radius:8px;height:6px}
+#odds span{display:block;background:#94afef;border-radius:8px;height:100%;transition:width .25s}
+#odds b{min-width:32px;text-align:right}
+#odds .hit{color:#2859bf;font-weight:700}
+#odds .hit span{background:#3664e9}
+#brainNote,#explain{font-size:.86em;color:var(--cool)}
+#kidBottom{padding:11px 0;background:none}
+#crib #kidReset{background:none;color:var(--cool);padding:6px 0;font-size:.88em}
+#book{position:absolute;inset:0;background:#f5f9ff;border-radius:27px;padding:28px;z-index:5;overflow:auto}
+#room:has(#book:not([hidden]),#school:not([hidden])){overflow:hidden}
+#book p{padding:14px 0;color:var(--cool)}
+#entries{background:white;max-height:52vh;overflow:auto;padding:0 14px 12px;border-radius:17px}
+#entries>div{display:grid;grid-template-columns:1.1fr 1.4fr 1fr 1fr;text-align:right;padding:11px 12px;border-bottom:1px solid #e2ebff}
+#entries>div:first-child{position:sticky;top:0;background:#fff;font-weight:bold}
+#entries span:first-child{text-align:left}
+.sip{position:absolute;top:34%;right:9%;opacity:0}
+.sip svg{width:60px}
+@media(prefers-reduced-motion:no-preference){
+  #kidPop{animation:kid-in .26s ease-out}
+  #shuguang{animation:breathe 4s ease-in-out infinite}
+  .sipping #shuguang{animation:gulp .8s ease-in-out}
+  .sipping .sip{animation:sip .95s both}
+  @keyframes kid-in{from{translate:0 9px;opacity:0}}
+  @keyframes breathe{50%{translate:0 -4px}}
+  @keyframes gulp{30%{rotate:-4deg;translate:0 -8px}65%{rotate:3deg;translate:0 3px}}
+  @keyframes sip{0%{opacity:0;transform:translateX(52px)}25%,70%{opacity:1;transform:translate(-30%,-5%) rotate(-79deg)}90%,100%{opacity:0;transform:translate(0,-45%) rotate(-63deg)}}
+}
+@media(min-width:761px) and (max-height:760px){#room{padding:11px 18px 0}.kidSky{min-height:308px}.milkBar,.brain{padding:12px 16px}.nodes{margin-bottom:7px;padding-bottom:6px}#wiring{height:70px}#crib .babyTop{margin-bottom:10px}}
+@media(max-width:940px){#crib{font-size:14px}#room{padding:16px 14px 0}.milkBar,.brain{padding:13px}.sceneBtns{flex-wrap:wrap}#crib .sceneBtns button{padding:5px}}
+@media(max-width:760px){
+  #room{max-height:96dvh;border-radius:21px;padding:12px 10px 0;width:min(96vw,510px)}
+  .babyTop strong{font-size:1.16em}.babyTop>div{display:block}.babyTop small{display:block;padding:0;background:none}
+  #crib .babyTop{margin:0 1px 10px}.babyBody{grid-template-columns:1fr;gap:10px}
+  #crib .portrait{display:grid;grid-template-columns:1fr 1fr}
+  .kidSky{grid-row:span 2;min-height:245px}
+  #shuguang{height:calc(100% - 93px);bottom:24px}
+  #stageBadge{font-size:.75em;bottom:7px;padding:4px 8px}
+  #babyWord{font-size:.86em;padding:7px;top:8px;min-height:38px;left:4%;right:4%}
+  .voice{padding:6px 5px;font-size:.82em;justify-content:space-around;flex-wrap:wrap}
+  #scenes,#realTip{padding:7px 10px 10px}
+  .sceneTitle{display:block;text-align:center}.sceneTitle small{display:block}
+  .sceneBtns{display:grid;grid-template-columns:1fr 1fr}#crib .sceneBtns button{font-size:.81em;padding:6px 2px}
+  #crib .fridge{gap:5px;padding:10px 8px}#crib #feedOne,#crib #feedAll{font-size:.89em;padding:5px 9px}
+  .fridge small{font-size:.77em}.fridge .milkIcon{width:30px}.nodes{margin-bottom:5px;padding-bottom:3px}
+  #wiring{height:76px}.desk{gap:10px}#odds{gap:7px;font-size:.8em}
+  #book{padding:15px}#entries{padding:0;font-size:.84em}#entries>div{padding:10px 6px}
+}
+#kidPop:hover{background:transparent}
+#care,.traits{display:flex;align-items:center;gap:7px;font-size:.89em}
+#care{margin:14px 0 9px}
+#care span{color:#516690;margin-right:auto}
+#crib #care button{font-size:1em;flex:1;padding:5px 8px;min-height:31px;color:#546588;border:1px solid #e1e9fc;background:white;border-radius:10px}
+#crib #care button[aria-pressed=true]{background:#e8efff;color:#204ed6;border:1.5px solid #547dff}
+.traits{justify-content:space-evenly;color:#5c7096;margin:10px 0 0;position:relative}
+.traits .dominant{color:#214dcc;font-weight:bold}
+#crib .voice button{font-size:.93em;padding:4px 8px;min-height:29px}
+#crib #love{color:#b24172;background:#fff0f6}#crib #againSay{color:#3a5daa;background:#f0f4ff}
+@media(max-width:760px){
+  #care{gap:4px;font-size:.84em}
+  #crib #care button{padding:4px 3px}
+  #crib .voice{padding:7px 5px 0;gap:4px;display:grid;grid-template-columns:1fr 1fr;align-content:center}
+  #crib .voice button,#crib #speech{padding:3px 2px}
+  .sip svg{width:28px}.sip{right:0;top:48%}
+}
+.bubbleCard{overflow-wrap:anywhere;min-width:0}
+#speaker{display:block;font-size:.8em;color:#4166bc;margin-bottom:2px}
+#kidLink>span:first-of-type{min-width:0;display:flex;align-items:center}
+#kidLink #babyTag{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#kidLink #peek{flex:none;margin-left:7px}
+#crib .identity,#babyHeading,#babyName{min-width:0}
+#crib #rename{background:transparent;font-size:1em;color:var(--ink);gap:7px;min-width:0;padding:0 2px;justify-content:flex-start;max-width:100%}
+#babyHeading{display:flex;align-items:baseline}
+#babyName{overflow:hidden;text-overflow:ellipsis}
+#crib #rename svg{flex:none;color:#5473bf}
+#crib #rename:hover{background:#e5edff}
+#crib #origin,#crib #practice,#crib #kidClose{flex:none}
+#learned{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);width:max-content;max-width:92%;overflow-wrap:anywhere;z-index:4;border-radius:18px;box-shadow:0 4px 15px #63400c22;border:1px solid #f1c665;background:linear-gradient(110deg,#fff6cc,#ffe3a1);color:#76400b;font-weight:700;text-align:center;padding:7px 14px}
+#editHeading,#tipName{overflow-wrap:anywhere}
+@media(max-width:760px){
+  #learned{font-size:.84em;padding:5px 9px;bottom:7px;border-radius:12px}
+  #crib #rename{gap:4px}
+  #crib #origin{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #crib .fridge small{white-space:normal}
+  #crib #growth{font-size:.8em}
+}
+#babyWord{overflow-wrap:anywhere;word-break:break-word}
+#school{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;justify-content:center;background:#f5f9ff;padding:28px 15%;overflow:auto}
+#school>.row{font-size:1.12em}
+#school p{padding:15px 0;color:#345bc2}
+#phrase{display:block;color:#122f55;background:white;border:1px solid #afc9ff;padding:13px;width:100%;border-radius:12px;margin:12px 0}
+#privacyTip{font-weight:400;color:#5a7097;margin-bottom:15px}
+#crib #remember{background:#345eec;color:#fff;min-height:42px}
+@media(max-width:760px){#school{padding:18px}}
+
+/* Incubation */
+#kidLink img.shellIcon{object-fit:contain;object-position:center;transform:scale(1.14)}
+#eggView{display:grid;grid-template-columns:40fr 53fr;gap:18px}
+#eggSky{position:relative;isolation:isolate;min-height:414px;border-radius:23px;overflow:hidden;background:radial-gradient(ellipse at 46% 58%,#efffff 1%,#b4f1ff8a 35%,transparent 68%),linear-gradient(155deg,#4863d6 0%,#70a5f7 37%,#b3eaff 76%,#effbff 100%);box-shadow:inset 0 0 0 1px #527de12e}
+#eggSky:before,#eggSky:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1}
+#eggSky:before{background:radial-gradient(circle,#fff9 1.2px,transparent 1.7px) 0 0/37px 49px,radial-gradient(circle,#fff 1.3px,transparent 1.7px) 0 0/103px 87px;mask-image:linear-gradient(#fff,transparent 85%)}
+#eggSky:after{top:62%;background:radial-gradient(ellipse 27% 35% at 4% 57%,#fff9 98%,transparent 100%),radial-gradient(ellipse 38% 48% at 94% 67%,#fff8 98%,transparent 100%),radial-gradient(ellipse 92% 60% at 54% 99%,#fff9 98%,transparent 100%)}
+#eggArt{position:absolute;inset:9% 3% 14% 6%;display:grid;place-items:center;transform-origin:50% 80%;filter:drop-shadow(0 13px 12px #20399727)}
+#eggArt svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:visible}
+#eggArt .eggTail{transform-origin:250px 264px}
+#eggArt .eggBody{transform-origin:170px 315px}
+#eggArt.almost .eggCrack{opacity:.48;stroke-dasharray:52 360;stroke-dashoffset:-116}
+#eggStars i{position:absolute;width:auto;height:auto;line-height:1;background:none;box-shadow:none;font-style:normal;color:white;text-shadow:0 1px 13px white;font-size:25px;opacity:.87}
+#eggStars i:nth-child(1){top:14%;left:11%;color:#fff2ac}
+#eggStars i:nth-child(2){top:10%;right:18%;font-size:31px}
+#eggStars i:nth-child(3){top:68%;right:12%;color:#fff8c7}
+#eggStars i:nth-child(4){top:62%;left:6%;font-size:16px}
+#eggStars i:nth-child(5){top:28%;left:77%;font-size:12px}
+#eggStars i:nth-child(6){top:7%;left:26%;font-size:13px}
+#shellPhase{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);font-size:.95em;font-weight:700;padding:6px 19px;color:white;background:#17396d;border:1px solid #ffffff7d;box-shadow:0 5px 14px #16277a2b;border-radius:32px;white-space:nowrap}
+#eggDesk{display:flex;flex-direction:column;gap:14px}
+#eggDesk section{padding:19px 23px;border:1px solid #d7e3f9;border-radius:21px;background:white;box-shadow:0 4px 9px #527bce09}
+#eggMeter .amt{margin-top:6px}
+#eggMeter .amt strong{font-size:2.36em}
+#eggFill{height:100%;border-radius:7px;background:linear-gradient(100deg,#4b60fa,#59d4ec);transition:width .36s ease}
+#eggHint{color:#56709b;font-size:.94em;margin-top:10px}
+#eggDesk #eggStory{flex:1;position:relative;padding-left:81px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(110deg,#e8eaff,#f5f6ff);border-color:#dce0ff}
+#eggStory b{color:#243e84;font-size:1.12em}
+#eggStory p{font-size:.96em;line-height:1.75;color:#506391;margin-top:4px}
+.eggWaves{position:absolute;left:20px;top:50%;transform:translateY(-50%);border-radius:50%;height:47px;width:47px;background:#fff;display:flex;align-items:center;justify-content:center;gap:2px;box-shadow:0 2px 14px #4761dd17}
+.eggWaves i{display:block;box-shadow:none;background:#5d68df;border-radius:4px;height:6px;width:2.8px}
+.eggWaves i:nth-child(2n){height:15px}.eggWaves i:nth-child(3n){height:11px}.eggWaves i:nth-child(4){height:23px}
+#eggSim .sceneTitle{color:var(--ink);font-weight:bold;font-size:1.06em}
+#eggSim .sceneTitle small{font-size:.81em;color:var(--cool)}
+#eggSim .sceneBtns{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:13px}
+#crib #eggSim button{padding:10px;min-height:41px;font-size:.98em;border:1px solid #d8e3ff;background:#f0f5ff}
+#crib #eggSim button:hover{background:#dfeaff;border-color:#9fbcff}
+#crib #eggSim button:last-child{color:#6947ac;background:#f4f0ff;border-color:#e0d6ff}
+#crib #supply{font-size:.9em}
+#firstSound{border-radius:12px;background:#fff3d6;color:#815724;padding:11px 16px;margin:0 0 12px;font-weight:bold}
+#crib #tryEgg{margin-left:auto}
+#crib #tryEgg,#crib #kidReset{flex:none}
+@media(prefers-reduced-motion:no-preference){
+  #eggArt .eggTail{animation:tailWave 3.4s ease-in-out infinite}
+  #eggArt .eggBody{animation:rockShell 4.1s ease-in-out infinite}
+  #eggArt.almost .eggTail{animation-duration:1.55s}
+  #eggArt .shellShine,#eggStars i:nth-child(2n){animation:glimmer 2.5s ease-in-out infinite}
+  .cracking #eggArt .eggBody{animation:eggCrackle .9s ease-in both}
+  .cracking #eggArt .eggCrack{stroke-dasharray:360;animation:fracture .62s ease-out both}
+  .cracking #eggArt{animation:shellBurst 1.15s ease-in both}
+  .cracking #eggStars{position:absolute;inset:0;animation:burstStars 1.14s ease-out both}
+  .justBorn .portrait{animation:meetBaby .51s cubic-bezier(.25,.83,.42,1.15)}
+  @keyframes rockShell{0%,100%{transform:rotate(0deg)}50%{transform:rotate(2deg)}}
+  @keyframes tailWave{0%,57%,100%{transform:rotate(0)}16%{transform:rotate(-9deg)}31%{transform:rotate(4deg)}42%{transform:rotate(-4deg)}}
+  @keyframes glimmer{0%,100%{opacity:.45}50%{opacity:1}}
+  @keyframes eggCrackle{0%,100%{transform:rotate(0)}16%,45%,73%{transform:rotate(-5deg)}28%,58%,82%{transform:rotate(6deg)}}
+  @keyframes fracture{from{opacity:.25;stroke-dashoffset:360}to{opacity:1;stroke-dashoffset:0}}
+  @keyframes shellBurst{0%,61%{scale:1;opacity:1}81%{scale:1.13;filter:brightness(1.5);opacity:1}100%{scale:1.28;opacity:0;filter:brightness(2.1)}}
+  @keyframes burstStars{0%,58%{scale:1}78%{scale:.55;opacity:1}100%{scale:1.36;opacity:.35}}
+  @keyframes meetBaby{from{opacity:.1;transform:translateY(8px) scale(.93)}to{opacity:1;transform:none}}
+}
+@media(max-width:940px){#eggDesk section{padding:16px}#eggView{gap:13px}}
+@media(max-width:760px){
+  #eggView{grid-template-columns:1fr;gap:10px}
+  #eggSky{min-height:clamp(205px,34dvh,295px)}
+  #eggArt{inset:3% 1% 14% 5%}
+  #eggDesk{gap:9px}#eggDesk section{padding:13px 15px;border-radius:17px}
+  #eggDesk #eggStory{padding-left:57px}
+  .eggWaves{left:10px;scale:.78;transform-origin:0 0}
+  #shellPhase{bottom:4%;padding:4px 14px;font-size:.85em}
+  #eggMeter .amt{margin-top:2px}#eggMeter .amt strong{font-size:1.86em}
+  #eggMeter .tank,#eggHint{margin-top:6px}
+  #eggStory b{font-size:1em}#eggStory p{font-size:.9em;line-height:1.45}
+  #eggSim .sceneBtns{margin-top:8px}#crib #eggSim button{min-height:36px;padding:6px}
+  #kidBottom{flex-wrap:wrap;gap:3px 9px}#kidBottom #explain{flex:1;min-width:145px}
+  #crib #tryEgg{font-size:.84em}
+  #crib #supply{font-size:.84em;padding:0;display:block;margin:0 auto}
+}
+#crib #options{flex:none;background:white;border-radius:100%;width:37px;height:37px;padding:0;color:#395da0}
+#crib #options:hover,#crib #kidClose:hover{background:#e0ebff}
+#room:has(#vault:not([hidden])){overflow:hidden}
+#vault{position:absolute;inset:0;background:#f4f8ff;overflow:auto;padding:24px 28px;z-index:8}
+#vault .row{margin-bottom:18px}
+#switches,.safe{background:white;border:1px solid #dce8fe;border-radius:18px;padding:19px;margin-bottom:14px}
+#vault label{display:flex;align-items:center;gap:9px;cursor:pointer;padding:7px 0}
+#vault input{margin:0;accent-color:#335dea;flex:none;width:17px;height:17px}
+#vault p{font-size:.93em;color:var(--cool);margin-top:8px;overflow-wrap:anywhere}
+#vault .safeActions{display:flex;gap:9px;margin-top:15px}
+#crib #backup{background:#345eec;color:white}#vault #applySave{background:#982944;color:white}
+#vault #restoreHint{font-weight:700;color:#942842}
+@media(max-width:760px){
+  #vault{padding:17px}#switches,.safe{padding:13px}
+  #kidLink{right:9px;top:111px}
+  #crib .babyTop{gap:5px}
+  #crib #options,#crib #kidClose{width:31px;height:31px}
+  #crib #practice{padding:5px 8px}
+  #babyHeading{font-size:1.08em}
+  #crib .identity{overflow:hidden}
+}
+@media(max-width:384px){
+  #crib .portrait{display:flex}
+  .voice{grid-template-columns:repeat(4,1fr)!important}
+  #crib .fridge .milkIcon{display:none}
+  #crib .fridge{padding:8px 5px}
+}

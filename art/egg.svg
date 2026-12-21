@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" role="img" aria-label="蓝白鲸尾从戴着小金冠的珍珠蛋背后探出来">
+ <defs>
+  <radialGradient id="egg-pearl" cx=".37" cy=".26" r=".8">
+   <stop stop-color="#ffffff"/><stop offset=".38" stop-color="#fbfcff"/><stop offset=".68" stop-color="#e3edff"/><stop offset=".84" stop-color="#b8cafa"/><stop offset=".94" stop-color="#8fa4eb"/><stop offset="1" stop-color="#d7f8ff"/>
+  </radialGradient>
+  <linearGradient id="egg-tail" x2=".24" y2="1">
+   <stop stop-color="#7e9dff"/><stop offset=".18" stop-color="#4e62d6"/><stop offset=".47" stop-color="#293684"/><stop offset=".8" stop-color="#273288"/><stop offset="1" stop-color="#444fba"/>
+  </linearGradient>
+  <linearGradient id="egg-waves" x1="0" y1="0" x2="1" y2=".32">
+   <stop stop-color="#4965c9"/><stop offset=".19" stop-color="#8ab1ff"/><stop offset=".45" stop-color="#548cf8"/><stop offset=".76" stop-color="#355dd1"/><stop offset=".94" stop-color="#273b99"/><stop offset="1" stop-color="#6a8aff"/>
+  </linearGradient>
+  <linearGradient id="egg-gold" x1="0" y1="0" x2=".24" y2="1">
+   <stop stop-color="#ffffb5"/><stop offset=".23" stop-color="#ffdf74"/><stop offset=".43" stop-color="#e7942a"/><stop offset=".69" stop-color="#fbba3e"/><stop offset=".88" stop-color="#ffef9b"/><stop offset="1" stop-color="#ed9322"/>
+  </linearGradient>
+  <linearGradient id="egg-silk" x1=".2" x2=".9" y2="1">
+   <stop stop-color="#abefff"/><stop offset=".24" stop-color="#62d6ff"/><stop offset=".49" stop-color="#38a3fb"/><stop offset=".82" stop-color="#3374de"/><stop offset="1" stop-color="#2648ab"/>
+  </linearGradient>
+  <radialGradient id="egg-blue" cx=".6" cy=".98" r=".9">
+   <stop stop-color="#beffff"/><stop offset=".26" stop-color="#33d5ff"/><stop offset=".64" stop-color="#1465e0"/><stop offset="1" stop-color="#18276d"/>
+  </radialGradient>
+  <radialGradient id="egg-gem" cx=".39" cy=".28" r=".7">
+   <stop stop-color="white"/><stop offset=".37" stop-color="#fffbec"/><stop offset=".66" stop-color="#f1e1dc"/><stop offset=".92" stop-color="#c193a7"/><stop offset="1" stop-color="#ffe5b1"/>
+  </radialGradient>
+  <path id="egg-shell" d="M170 57C111 57 58 159 58 224C58 286 103 322 170 322C237 322 282 286 282 224C282 159 229 57 170 57Z"/>
+  <clipPath id="egg-mask"><use href="#egg-shell"/></clipPath>
+  <path id="egg-spark" d="M0-13Q2-2 10 0Q2 2 0 13Q-2 2-10 0Q-2-2 0-13"/>
+  <g id="egg-bead"><circle r="6.5" fill="url(#egg-gem)" stroke="#a35f2d" stroke-width="1.7"/><circle r="2.2" cx="-2" cy="-2.5" fill="#fff"/></g>
+ </defs>
+ <ellipse cx="178" cy="325" rx="111" ry="13" fill="#4967bb" opacity=".14"/>
+ <ellipse cx="177" cy="322" rx="82" ry="8" fill="#293e95" opacity=".16"/>
+ <g class="eggTail" stroke="#162368" stroke-width="3.6" stroke-linejoin="round">
+  <path fill="url(#egg-tail)" d="M215 242C264 275 318 261 318 208C318 196 299 199 282 184C267 171 264 146 273 135C279 129 280 140 296 140C313 140 326 142 334 160C344 143 351 147 365 147C379 147 380 136 385 144C391 160 381 183 366 191C351 199 338 195 337 210C334 273 302 300 249 298Z"/>
+  <path fill="#fcf7ff" stroke="none" d="M269.8 153Q274 170 301 177Q321 183 320 207Q318 196 302 193Q274 185 269.8 153ZM385 156Q380 174 353 178Q335 180 331 206C327 247 301 281 252 271L262 296Q331 288 335 211C336 194 349 198 365 189Q382 179 385 156Z"/>
+  <path stroke="none" fill="#b8beff" d="M274 136Q277 147 301 146Q324 147 332 165Q325 143 303 143Q280 142 274 136M339 161Q348 152 365 153Q381 153 384 144Q378 149 365 149Q345 148 339 161" opacity=".8"/>
+  <path fill="none" stroke="#7d92fb" stroke-linecap="round" stroke-width="3.5" d="M315 234Q305 258 277 261"/>
+  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3" d="m279 145 6 3m87 7 4-2" opacity=".9"/>
+ </g>
+ <g class="eggBody" stroke-linejoin="round" stroke-linecap="round">
+  <use href="#egg-shell" fill="url(#egg-pearl)" stroke="#203378" stroke-width="6"/>
+  <g clip-path="url(#egg-mask)">
+   <path d="M47 181Q71 280 174 280C246 280 276 221 287 175L305 344H34Z" fill="#a6dcff" opacity=".5"/>
+   <path fill="url(#egg-waves)" d="M48 196C68 212 73 236 99 239C135 243 136 209 166 209C199 209 202 248 241 238Q266 234 289 196L288 328H41Z"/>
+   <path fill="none" stroke="#fff" stroke-width="5" d="M47 210C70 226 72 247 99 249C135 253 140 220 166 220C199 220 200 256 243 247Q273 241 293 209"/>
+   <path fill="none" stroke="#c2884c" stroke-width="4" d="M49 196C68 212 73 236 99 239C135 243 136 209 166 209C199 209 202 248 241 238Q266 234 289 196"/>
+   <path fill="none" stroke="#ffe5a0" stroke-width="2.6" d="M49 195C68 211 73 235 99 238C135 242 136 208 166 208C199 208 202 247 241 237Q266 233 289 195"/>
+   <path d="M56 249Q98 313 188 305Q256 299 283 242L284 327H50Z" fill="#1a308a" opacity=".62"/>
+   <path d="M54 243C71 286 121 303 174 303Q257 302 286 235" fill="none" stroke="#badfff" stroke-width="3"/>
+   <path d="M49 203C54 276 120 329 199 315Q110 346 39 266" fill="#bdfaff" opacity=".56"/>
+   <g fill="#cbeeff">
+    <use href="#egg-spark" transform="translate(101 266) scale(.74)"/>
+    <use href="#egg-spark" transform="translate(227 269) scale(.62)"/>
+    <circle cx="85" cy="254" r="2.5"/><circle cx="118" cy="271" r="2"/>
+    <circle cx="248" cy="260" r="2.3"/><circle cx="212" cy="273" r="2"/>
+   </g>
+   <use href="#egg-spark" fill="url(#egg-gold)" stroke="#b57124" stroke-width="1.1" transform="translate(166 260) scale(1.45)"/>
+   <path d="M76 191Q96 103 146 77" stroke="#fff" stroke-width="9" fill="none" opacity=".9"/>
+   <path d="M264 223Q272 182 237 119" stroke="#a5b0ee" stroke-width="6" fill="none" opacity=".45"/>
+  </g>
+  <g fill="#a8c9ff">
+   <circle cx="91" cy="202" r="4"/><circle cx="116" cy="191" r="6"/>
+   <circle cx="197" cy="133" r="3"/><circle cx="239" cy="208" r="3"/>
+   <circle cx="102" cy="159" r="3"/><circle cx="219" cy="169" r="3.5"/>
+  </g>
+  <g fill="url(#egg-gold)">
+   <use href="#egg-spark" transform="translate(129 149) scale(.92)"/>
+   <use href="#egg-spark" transform="translate(203 185) scale(.66)"/>
+   <use href="#egg-spark" transform="translate(107 214) scale(.53)"/>
+   <use href="#egg-spark" transform="translate(178 164) scale(.39)"/>
+  </g>
+  <g transform="translate(159 53) rotate(-12)">
+   <ellipse cy="10" rx="44" ry="9" fill="#525c9e" opacity=".21"/>
+   <path d="M-38 11L-54-26L-28-15L-30-32L-14-18L0-42L14-18L30-32L28-15L54-26L38 11Q0 2-38 11Z" fill="url(#egg-gold)" stroke="#914b23" stroke-width="2.7"/>
+   <path d="M-46-18L-29-9L-32 4L-38-2ZM46-18L29-9L32 4L38-2Z" fill="#bd661e"/>
+   <path d="M-38 4Q0-4 38 4L37 13Q0 5-37 13Z" fill="url(#egg-gold)" stroke="#ae6424" stroke-width="2"/>
+   <path d="M-35 7Q0 0 35 7" fill="none" stroke="#fff8bc" stroke-width="2.3"/>
+   <use href="#egg-bead" x="-54" y="-26"/><use href="#egg-bead" x="-30" y="-32"/>
+   <use href="#egg-bead" x="30" y="-32"/><use href="#egg-bead" x="54" y="-26"/>
+   <use href="#egg-bead" transform="translate(0 -42) scale(1.21)"/>
+   <path d="M0-31C-31-4 0 5 10-8Q16-17 0-31Z" fill="url(#egg-blue)" stroke="#fff9b0" stroke-width="2.1"/>
+   <path d="M-4-21L-7-15M2-8H4" stroke="white" stroke-width="3.1"/>
+   <g fill="#2161d8" stroke="#ffeb87" stroke-width="1.7"><circle cx="-22" cy="-7" r="4"/><circle cx="22" cy="-7" r="4"/></g>
+  </g>
+  <g transform="translate(229 106) rotate(16)" stroke="#2451a8" stroke-width="2.6">
+   <path fill="url(#egg-silk)" d="M1 2C-8 25-13 41-30 46L-24 30L-37 29Q-11 21-10-4M1 0Q20 6 38 27L23 24L19 37Q16 20-3 10"/>
+   <path fill="url(#egg-silk)" d="M-7-6C-45-37-50-24-44 3Q-41 22-8 5ZM7-6C41-37 46-25 44 3Q41 22 8 5Z"/>
+   <path fill="#285cce" stroke="none" d="M-5 0Q-26-5-38 6Q-33 10-5 3M5 0Q29-6 38 5Q33 10 5 3"/>
+   <path fill="url(#egg-silk)" d="M-10-6Q0-14 10-6L9 6Q0 13-9 6Z"/>
+   <path d="M-37-18Q-30-18-23-13M27-15L33-17M-4-5L0-6" fill="none" stroke="#dfffff" stroke-width="3"/>
+  </g>
+  <path class="eggCrack" d="M70 171L103 181 120 165 153 190 175 168 190 180 218 161 247 175 270 162M153 190L146 200 154 213M120 165L117 154" fill="none" stroke="#4758a7" stroke-width="3.5" opacity="0"/>
+ </g>
+ <g class="shellShine" fill="white">
+  <use href="#egg-spark" transform="translate(43 124) scale(1.16)"/>
+  <use href="#egg-spark" transform="translate(290 89) scale(.85)"/>
+  <use href="#egg-spark" transform="translate(320 293) scale(1.1)"/>
+  <use href="#egg-spark" transform="translate(81 287) scale(.66)"/>
+ </g>
+</svg>

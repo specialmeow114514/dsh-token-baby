@@ -1,0 +1,51 @@
+{
+  "name": "dsh-token-baby",
+  "version": "0.1.0",
+  "description": "薯光育婴室 · Raise a whale-tailed companion with DeepSeek Harness usage. Local learning, no additional model calls.",
+  "license": "MIT",
+  "author": "specialmeow114514",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/specialmeow114514/dsh-token-baby.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "virtual-pet",
+    "token-baby"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.cjs",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.cjs",
+    "cordis.patch.yml",
+    "ARTWORK.md"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test && node build.mjs --check",
+    "demo": "node build.mjs --demo",
+    "release": "node build.mjs --demo && npm test && npm pack --ignore-scripts --pack-destination dist"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
